@@ -9,7 +9,7 @@ Buscando meu primeiro estágio em tecnologia em 2027.
 
 **[PI1-Kolping](https://github.com/cappucinamo/PI1-Kolping)** — projeto integrador da Fatec: aplicação para a Comunidade Kolping da Aldeia de Carapicuíba, começando como protótipo em Java e evoluindo para web.
 
-Estudando também no Boot.dev: [boot.dev/u/winterbear](https://www.boot.dev/u/winterbear)
+Estudando também no Boot.dev: [boot.dev/u/cappucinamo](https://www.boot.dev/u/cappucinamo)
 
 Fora do código: música alternativa, filmes cult e uns animes relevantes (Evangelion conta).
 
@@ -28,7 +28,7 @@ Looking for my first internship in tech in 2027.
 
 **[PI1-Kolping](https://github.com/cappucinamo/PI1-Kolping)** — Fatec integrative project: an application for Comunidade Kolping da Aldeia de Carapicuíba, a local social institution, starting as a Java prototype and evolving into a web app.
 
-Also studying on Boot.dev: [boot.dev/u/winterbear](https://www.boot.dev/u/winterbear)
+Also studying on Boot.dev: [boot.dev/u/cappucinamo](https://www.boot.dev/u/cappucinamo)
 
 Outside code: alternative music, cult films and a few relevant anime (Evangelion counts).
 
